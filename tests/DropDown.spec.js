@@ -39,6 +39,5 @@ test.only('Dropdown', async({page})=>
   }
 }
 
-
 }
 )

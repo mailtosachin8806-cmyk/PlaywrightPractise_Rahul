@@ -2,7 +2,6 @@ const{test,spec}= require('@playwright/test')
 
 test.only("UI Calender Handling", async({page})=>
 {
-
     const monthNumber = "7";
     const date = "25";
     const year = "2027";

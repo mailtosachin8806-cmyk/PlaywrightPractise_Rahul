@@ -69,5 +69,6 @@ test.only('E2E Scenario',async({page})=>
     }
     const orderIdDetails  = await page.locator("//div[@class='col-text -main']").textContent();
     expect(orderID.includes(orderIdDetails)).toBeTruthy();
+ 
     
 });

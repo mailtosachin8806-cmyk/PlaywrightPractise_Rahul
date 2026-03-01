@@ -45,6 +45,7 @@ test('UI Dropdown handling', async({page})=>
     expect(await page.locator("//input[@id='terms']").isChecked()).toBeFalsy();
     await expect(documentlink).toHaveAttribute("class","blinkingText");
 
+    
 })
 
 test('Window Handlings', async({browser})=>

@@ -18,6 +18,7 @@ const config = ({
     channel: 'chrome',
     screenshots : 'on',
     trace: 'retain-on-failure',
+    
   },
 });
 module.exports = config
